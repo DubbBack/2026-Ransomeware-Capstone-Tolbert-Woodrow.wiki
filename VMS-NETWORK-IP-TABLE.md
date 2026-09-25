@@ -1,5 +1,8 @@
 
-| Header 1 | Header 2 | Header 3 |
+| Machine | IP Address | Subnet |
 | --- | --- | --- |
-| Row 1, Col 1 | Row 1, Col 2 | Row 1, Col 3 |
-| Row 2, Col 1 | Row 2, Col 2 | Row 2, Col 3 |
+| Kali Attacker | 172.16.1.101 | 255.255.255.0 |
+| Target-Weak | 172.16.1.102 | 255.255.255.0 |
+| Target-Hardened | 172.16.1.100 | 255.255.255.0 |
+| Wazuh-Monitor | 172.16.1.103 | 255.255.255.0 |
+| Router | 172.16.1.1 | 255.255.255.0 |
