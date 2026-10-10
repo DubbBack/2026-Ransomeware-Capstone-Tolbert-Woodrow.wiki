@@ -1,6 +1,6 @@
 # Design:  
 Design details of your project. This section can include various visualizations (e.g., user interfaces, screenshots) that depict your final project implementation.  
-<img width="519" height="404" alt="image" src="https://github.com/user-attachments/assets/a3ec2e07-fc25-4c8c-9969-f7aff5375197" />
+<img width="519" height="404" alt="image" src="https://github.com/user-attachments/assets/3c5ab01f-4c1a-42f0-9c74-d29c4cda611f" />
 
 
 ## Architecture:
