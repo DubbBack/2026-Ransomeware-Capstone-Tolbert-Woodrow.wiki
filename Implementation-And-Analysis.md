@@ -1,5 +1,7 @@
 # Design:  
 Design details of your project. This section can include various visualizations (e.g., user interfaces, screenshots) that depict your final project implementation.  
+<img width="519" height="404" alt="image" src="https://github.com/user-attachments/assets/a3ec2e07-fc25-4c8c-9969-f7aff5375197" />
+
 
 ## Architecture:
 Statement and descriptions of systems and structures (e.g., data structures) used in the implementation of your project. This section should detail the inter- and intra-workings of your software and the systems on which the software relies.
