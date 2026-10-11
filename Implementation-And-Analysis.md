@@ -13,13 +13,14 @@ Results of quantitative and/or qualitative analysis. This section is most applic
 ## Features: 
 Describe the planned features which were implemented. Briefly discuss the planned features that were not implemented.  
 
-Looking into the features that we are deciding to use, we couldn't have done anything without the use of proxmox and our virtual machines(VMs). We gained access to 5 VMs that allowed us to create our environment and test our code quickly and isolated. The ensured that our code would not be able to get out from our network. 
+Looking into the features that we are deciding to use, we couldn't have done anything without the use of proxmox and our virtual machines(VMs). We gained access to 4 VMs that allowed us to create our environment and test our code quickly and isolated. The ensured that our code would not be able to get out from our network. 
 
 The tool we used to monitor the process was Wazuh. This tool allowed us to better examine our testing which helped us understand the process of the attack. 
 
 The Ransomware script was a very key feature and component to our project. ...
 
-
+### Features that were not implemented:
+Originally our project was planned to have 8 VMs that would be the environment for our project. After some communication with Champlain's Cyber-Admin, Our faculty advisor for this project, and each other, we decided to lower our environment down to 4 VMs and the Router.
 
 ## Testing:
 A brief overview of what and how you tested your project codebase.  
