@@ -3,8 +3,16 @@ Design details of your project. This section can include various visualizations 
 <img width="754" height="283" alt="image" src="https://github.com/user-attachments/assets/ff00c247-78f3-4a56-9aa7-9c34f32bbfb3" />
 <img width="715" height="612" alt="Screenshot 2026-10-11 at 5 14 25 PM" src="https://github.com/user-attachments/assets/d982f1d9-de5a-45c4-a735-602fc5718b5d" />
 
+## Architecture:
+
+We are building our environment in Proxmox, and it consists of four virtual machines and a pfSense router. These machines include a Kali Linux attacker, a vulnerable Windows 11 workstation, a hardened Linux workstation and an Ubuntu server intended to run Wazuh for security monitoring. The network has been isolated by Champlain College's Cyber Administration team to ensure that our testing does not affect external systems. Our network design uses the 172.16.1.0/24 subnet for the organization's systems, with pfSense providing routing and firewall capabilities.
+
+The attacker machine will simulate the initial compromise, while the vulnerable and hardened workstations will represent systems with different levels of security. Wazuh will be used to collect logs and monitor suspicious activity during the simulation.
+
 ## Algorithms:
-Implementations, explanations, and performance of important algorithms in use as part of your project.  
+Our project will use a controlled ransomware simulation to demonstrate several stages of a ransomware attack. These stages include gaining initial access to the vulnerable workstation, gathering information about the system, attempting lateral movement and modifying designated test files to represent ransomware activity. We originally planned to develop a custom ransomware script capable of carrying out these actions, but we are still determining the simplest and most effective way to implement the simulation.
+
+We also plan to use Wazuh to monitor the activity generated during testing. By reviewing authentication attempts, process execution, and file modifications, we hope to identify which stages of the simulated attack can be detected and even seen in real time.
 
 ## Analytical Results:
 Results of quantitative and/or qualitative analysis. This section is most applicable for projects with a data analysis focus or component.
