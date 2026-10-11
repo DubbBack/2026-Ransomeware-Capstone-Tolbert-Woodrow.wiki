@@ -15,7 +15,7 @@ Our project will use a controlled ransomware simulation to demonstrate several s
 We also plan to use Wazuh to monitor the activity generated during testing. By reviewing authentication attempts, process execution, and file modifications, we hope to identify which stages of the simulated attack can be detected and even seen in real time.
 
 ## Analytical Results:
-Results of quantitative and/or qualitative analysis. This section is most applicable for projects with a data analysis focus or component.
+At this stage, our group has primarily focused on planning and configuring the virtual environment, so we do not yet have enough experimental data. Once testing begins, we plan to collect information about the success of simulated attacks, suspicious activity recorded by Wazuh and the differences in behavior between our vulnerable and hardened systems.
 
 ## Features: 
 Describe the planned features which were implemented. Briefly discuss the planned features that were not implemented.  
