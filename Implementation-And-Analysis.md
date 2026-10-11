@@ -3,7 +3,7 @@ Design details of your project. This section can include various visualizations 
 <img width="593" height="303" alt="image" src="https://github.com/user-attachments/assets/4fbec98a-9872-44ee-9701-78343a1615e5" />.  
 <img width="754" height="283" alt="image" src="https://github.com/user-attachments/assets/ff00c247-78f3-4a56-9aa7-9c34f32bbfb3" />
 
-Our capstone project focuses on creating a controlled ransomware attack simulation within an isolated virtual network. The purpose of this project is to research and demonstrate how ransomware attacks can affect organizational systems, how attackers may take advantage of security vulnerabilities, and how organizations can detect and respond to these attacks.
+Our capstone project focuses on creating a controlled ransomware attack simulation within an isolated virtual network. Our capstone project focuses on demonstrating how ransomware continues to pose a significant threat to modern computer networks.
 
 We are developing a virtual environment that represents a small organizational network containing both vulnerable and hardened systems. The simulation will demonstrate different stages of a ransomware attack, including initial access, system reconnaissance, lateral movement, and ransomware-related file activity.
 
