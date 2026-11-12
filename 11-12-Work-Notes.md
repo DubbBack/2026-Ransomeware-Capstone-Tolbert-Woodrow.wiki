@@ -11,5 +11,3 @@ Added to the Administrators Group
 ## Setting up our Weak Target so that it is more vulnerable than your average system today. 
 <img width="617" height="722" alt="image" src="https://github.com/user-attachments/assets/126fb726-28e4-44cf-9a6b-25771d817444" />  
 <img width="627" height="847" alt="image" src="https://github.com/user-attachments/assets/3603bd2c-2975-4a7b-8be5-b9aa91573f74" />  
-
-## **Trying** to configure remote access to target VMs from the Kali Attacker
