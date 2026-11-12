@@ -11,4 +11,8 @@ Changing the Setting to Allow:
 <img width="995" height="170" alt="image" src="https://github.com/user-attachments/assets/9a5cb060-8bcb-47ca-9950-2d8e14679746" />   
 
 ### Enable WinRM:   
-The Network connectiong type is set to Public and needs to be changed to   
+```
+Enable-PSRemoting -Force
+``` 
+The network connection type is set to Public and needs to be changed to Private   
+<img width="1268" height="507" alt="image" src="https://github.com/user-attachments/assets/bcdf78fe-1588-45b1-a5dd-a6c1b561d495" />  
