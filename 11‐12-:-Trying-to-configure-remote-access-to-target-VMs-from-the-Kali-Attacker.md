@@ -2,7 +2,10 @@ Nmap scan: This checks connectivity from the Attacker VM to the Target Systems
 This scan is for the weakened and hardened systems  
 <img width="607" height="446" alt="image" src="https://github.com/user-attachments/assets/acab0397-ce1f-4ec5-ac07-202fc8294753" />  
 This scan is for the Wazuh System  
-<img width="537" height="209" alt="image" src="https://github.com/user-attachments/assets/7c268add-f6e5-4315-8ff1-ede40abae0f1" />
+<img width="548" height="213" alt="image" src="https://github.com/user-attachments/assets/09ddc99e-e0e7-47b9-b5aa-da208900ce50" />
 
 The PFSense Firewall has OPT1 (Attacker Network) set to default-deny, meaning packets are being dropped silently.  
 Changing the Setting to Allow:  
+
+Enabling RDP on the Weakened Target:  
+<img width="995" height="170" alt="image" src="https://github.com/user-attachments/assets/9a5cb060-8bcb-47ca-9950-2d8e14679746" />
