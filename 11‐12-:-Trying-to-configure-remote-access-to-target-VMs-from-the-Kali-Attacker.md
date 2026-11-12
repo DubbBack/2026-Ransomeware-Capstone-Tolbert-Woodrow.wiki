@@ -7,5 +7,7 @@ This scan is for the Wazuh System
 The PFSense Firewall has OPT1 (Attacker Network) set to default-deny, meaning packets are being dropped silently.  
 Changing the Setting to Allow:  
 
-Enabling RDP on the Weakened Target:  
+### Enabling RDP on the Weakened Target:  
 <img width="995" height="170" alt="image" src="https://github.com/user-attachments/assets/9a5cb060-8bcb-47ca-9950-2d8e14679746" />
+### Enable WinRM  
+### The Network connectiong type is set to Public and needs to be changed to 
