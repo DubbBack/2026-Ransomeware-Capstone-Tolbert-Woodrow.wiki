@@ -16,3 +16,6 @@ Enable-PSRemoting -Force
 ``` 
 The network connection type is set to Public and needs to be changed to Private   
 <img width="1268" height="507" alt="image" src="https://github.com/user-attachments/assets/bcdf78fe-1588-45b1-a5dd-a6c1b561d495" />  
+
+## Enabling SSH on hardened target for remote access:
+
