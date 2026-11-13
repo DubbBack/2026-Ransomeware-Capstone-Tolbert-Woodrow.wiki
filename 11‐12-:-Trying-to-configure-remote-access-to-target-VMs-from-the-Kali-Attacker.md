@@ -27,4 +27,5 @@ Confirm it’s listening:
 ```
 sudo systemctl status ssh
 ```
+<img width="659" height="344" alt="image" src="https://github.com/user-attachments/assets/2bdefbaf-457f-4db5-a5ef-7c615c606814" />  
 
