@@ -28,7 +28,8 @@ netexec smb 172.16.1.102 -u CEO -p 'CEOPass123!' --local-auth -X 'Get-Process | 
 ```
 -x is lowercase for cmd, -X uppercase for PowerShell. --local-auth is there because CEO is a local account.  
 
-Using WinRM instead of SMB: 
+Using WinRM instead of SMB:  
+Possibly Quieter  
 ```
 netexec winrm 172.16.1.102 -u CEO -p 'CEOPass123!' --local-auth -x 'hostname'
 ```
