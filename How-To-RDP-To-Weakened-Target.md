@@ -1,5 +1,5 @@
 # These connection types allow us to remotely access and operate the Windows VM
-## RDP
+## winRM
 This is the Quietest Method; it allows you to run commands against the target system without leaving much of a trail.  
 The benefits of it are no files dropped, no service created. Nothing hits disk.
 ```
