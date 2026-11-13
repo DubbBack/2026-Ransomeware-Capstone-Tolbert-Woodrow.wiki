@@ -1,5 +1,5 @@
 # These connection types allow us to remotely access and operate the Windows VM
-## winRM
+## WinRM
 This is the Quietest Method; it allows you to run commands against the target system without leaving much of a trail.  
 The benefits of it are no files dropped, no service created. Nothing hits disk.
 ```
@@ -15,7 +15,7 @@ xfreerdp3 /u:CEO /p:'CEOPass123!' /v:172.16.1.102 /cert:ignore /dynamic-resoluti
 ```
 To Exit open CMD and type ```logoff```  
 
-## netexec
+## Netexec
 Netexec allows you to run commands against the target system straight from the Kali Attacker Terminal  
 
 Run a cmd command:  
