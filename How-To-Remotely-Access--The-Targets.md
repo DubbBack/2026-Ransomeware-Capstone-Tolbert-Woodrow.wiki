@@ -33,3 +33,8 @@ Possibly Quieter
 ```
 netexec winrm 172.16.1.102 -u CEO -p 'CEOPass123!' --local-auth -x 'hostname'
 ```
+# This is how to remotely connect to the Hardened Target: 
+```
+ssh CEO@172.16.1.100
+```
+Pass: CEOPass123!
